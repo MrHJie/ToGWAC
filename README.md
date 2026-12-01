@@ -1,6 +1,6 @@
 # ToGWAC
 
-ToGWAC（Topic-Gated Window Aggregation Classifier）识别工业监控专利中用于监测或控制的无线通信功能。输入为每个 DOCDB 专利族一件代表申请的英文标题和摘要，输出为该族的正类概率及二元判定。此目录提供 ToGWAC 的训练、验证、测试及四种结构对照的参考实现。
+ToGWAC（Topic-Gated Window Aggregation Classifier）识别工业监控专利中用于监测或控制的无线通信功能。输入为每个 DOCDB 专利族一件代表申请的英文标题和摘要，输出为该族的正类概率及二元判定。此目录提供 ToGWAC 的训练、验证、测试及四种结构对照的实现。
 
 ## 安装
 
